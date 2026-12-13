@@ -1,17 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="smoltorrent: distributed checkpoint sharding">
-  <rect width="200" height="200" rx="44" fill="#faf8f5"/>
-  <!-- lines behind -->
-  <path d="M100 100 L40 50 M100 100 L160 45 M100 100 L165 170" fill="none" stroke="#2c2c2c" stroke-width="5"/>
-  <!-- central checkpoint file -->
-  <rect x="72" y="58" width="56" height="72" rx="8" fill="#8a7355" stroke="#2c2c2c" stroke-width="6"/>
-  <path d="M112 58 L128 74 H112 Z" fill="#faf8f5" stroke="#2c2c2c" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M84 88 H116 M84 100 H116 M84 112 H108" fill="none" stroke="#faf8f5" stroke-width="4" stroke-linecap="round"/>
-  <!-- shards -->
-  <rect x="22" y="38" width="28" height="28" rx="5" fill="#8a7355" stroke="#2c2c2c" stroke-width="5"/>
-  <rect x="150" y="30" width="28" height="28" rx="5" fill="#6b8a94" stroke="#2c2c2c" stroke-width="5"/>
-  <rect x="148" y="148" width="30" height="30" rx="5" fill="#557a5f" stroke="#2c2c2c" stroke-width="5"/>
-  <!-- nodes -->
-  <circle cx="28" cy="24" r="7" fill="#2c2c2c"/>
-  <circle cx="176" cy="20" r="7" fill="#2c2c2c"/>
-  <circle cx="176" cy="186" r="7" fill="#2c2c2c"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="smoltorrent">
+  <rect x="0" y="0" width="200" height="200" rx="44" fill="#faf8f5"/>
+  <text x="78" y="118" font-family="Didot, 'Bodoni 72', Baskerville, Georgia, serif" font-size="100" font-weight="400" fill="#8a7355" text-anchor="middle">S</text>
+  <text x="126" y="142" font-family="Didot, 'Bodoni 72', Baskerville, Georgia, serif" font-size="100" font-weight="400" fill="#8a7355" text-anchor="middle">T</text>
 </svg>
