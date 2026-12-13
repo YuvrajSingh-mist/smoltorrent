@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="smoltorrent">
+  <rect x="0" y="0" width="200" height="200" rx="44" fill="#faf8f5"/>
+  <rect x="34" y="42" width="72" height="72" rx="14" fill="#8a7355" stroke="#2c2c2c" stroke-width="8"/>
+  <rect x="94" y="34" width="72" height="72" rx="14" fill="#6b8a94" stroke="#2c2c2c" stroke-width="8"/>
+  <rect x="58" y="94" width="84" height="72" rx="14" fill="#557a5f" stroke="#2c2c2c" stroke-width="8"/>
+  <circle cx="100" cy="100" r="14" fill="#faf8f5" stroke="#2c2c2c" stroke-width="8"/>
+</svg>
